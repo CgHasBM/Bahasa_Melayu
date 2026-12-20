@@ -1,7 +1,7 @@
 # Tukar nilai repo kepada: nama-pengguna-github/nama-repositori anda
 backend:
   name: github
-  repo: NAMA-PENGGUNA/NAMA-REPO
+  repo: CgHasBM/Bahasa_Melayu
   branch: main
 
 media_folder: uploads
