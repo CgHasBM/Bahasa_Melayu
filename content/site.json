@@ -1,18 +1,22 @@
 {
-  "name": "[Nama Anda]",
+  "name": "Cg Has",
   "tagline": "Belajar Bahasa Melayu dengan seronok",
-  "intro": "Tuisyen Bahasa Melayu untuk pelajar sekolah menengah, Tingkatan 1 hingga 5. Secara individu atau kumpulan kecil, dalam talian atau bersemuka.",
-  "about": "Saya [Nama Anda], guru Bahasa Melayu dengan [bilangan] tahun pengalaman.\n\n[Tulis kelayakan atau pengalaman mengajar anda di sini.]",
+  "intro": "Nota Bahasa Melayu sekolah menengah secara umum.",
+  "about": "Saya Cg Has, guru Bahasa Melayu sekolah menengah.\n\nSaya guru yang berkhidmat dibawah Kementerian Pendidikan Malaysia.",
   "subjects": [
-    {"name": "Tatabahasa", "levels": "Tingkatan 1-5", "detail": "Imbuhan, jenis ayat dan kesalahan bahasa"},
-    {"name": "Penulisan", "levels": "Tingkatan 1-5", "detail": "Karangan, surat dan ringkasan"},
-    {"name": "Kefahaman dan peribahasa", "levels": "Tingkatan 1-5", "detail": "Menjawab soalan dengan tepat"},
-    {"name": "Kesusasteraan", "levels": "Tingkatan 1-5", "detail": "Pantun, syair, sajak dan teks Komsas"}
+    {
+      "name": "Novel Leftenan Adnan Wira Bangsa",
+      "levels": "Tingkatan 4",
+      "detail": "Nota Interaktif Novel Leftenan Adnan Wira Bangsa"
+    }
   ],
-  "rates": "Kelas individu: [harga] sejam\nKumpulan kecil: [harga] seorang sejam\nMasa: [hari dan masa]",
+  "rates": "",
   "whatsapp": "",
   "email": "",
   "links": [
-    {"title": "Kamus Dewan dalam talian (Dewan Bahasa dan Pustaka)", "url": "https://prpm.dbp.gov.my/"}
+    {
+      "title": "Kamus Dewan dalam talian (Dewan Bahasa dan Pustaka)",
+      "url": "https://prpm.dbp.gov.my/"
+    }
   ]
 }
