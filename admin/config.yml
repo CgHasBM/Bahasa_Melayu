@@ -1,0 +1,68 @@
+# Tukar nilai repo kepada: nama-pengguna-github/nama-repositori anda
+backend:
+  name: github
+  repo: NAMA-PENGGUNA/NAMA-REPO
+  branch: main
+
+media_folder: uploads
+public_folder: /uploads
+
+collections:
+  - name: laman
+    label: Kandungan laman
+    files:
+      - name: site
+        label: Perkataan, subjek dan hubungan
+        file: content/site.json
+        fields:
+          - {label: Nama anda, name: name, widget: string}
+          - {label: Tajuk utama, name: tagline, widget: string}
+          - {label: Pengenalan, name: intro, widget: text}
+          - {label: Tentang saya, name: about, widget: text}
+          - label: Subjek
+            name: subjects
+            widget: list
+            fields:
+              - {label: Nama subjek, name: name, widget: string}
+              - {label: Tingkatan, name: levels, widget: string, required: false}
+              - {label: Keterangan, name: detail, widget: string, required: false}
+          - {label: Yuran dan masa, name: rates, widget: text, required: false}
+          - {label: Nombor WhatsApp (dengan kod negara, contoh 60123456789), name: whatsapp, widget: string, required: false}
+          - {label: E-mel, name: email, widget: string, required: false}
+          - label: Pautan berguna
+            name: links
+            widget: list
+            required: false
+            fields:
+              - {label: Tajuk, name: title, widget: string}
+              - {label: Alamat web, name: url, widget: string}
+  - name: bahan
+    label: Nota dan permainan
+    files:
+      - name: notes
+        label: Nota
+        file: content/notes.json
+        fields:
+          - label: Nota
+            name: items
+            widget: list
+            fields:
+              - {label: Tajuk, name: title, widget: string}
+              - {label: Bahagian, name: category, widget: select, options: [Tatabahasa, Penulisan, Peribahasa, Kesusasteraan, Kefahaman, Lain-lain]}
+              - {label: Tingkatan, name: forms, widget: select, multiple: true, options: ["1","2","3","4","5"]}
+              - {label: Fail (PDF, gambar, dll.), name: file, widget: file, required: false}
+      - name: quiz
+        label: Soalan permainan
+        file: content/quiz.json
+        fields:
+          - label: Soalan
+            name: items
+            widget: list
+            fields:
+              - {label: Peribahasa (guna ... untuk bahagian yang hilang), name: q, widget: string}
+              - {label: Jawapan betul, name: a, widget: string}
+              - label: Jawapan salah
+                name: w
+                widget: list
+                field: {label: Pilihan, name: pilihan, widget: string}
+              - {label: Maksud, name: m, widget: text, required: false}

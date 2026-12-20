@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cikgu Bahasa Melayu</title>
+<meta name="description" content="Tuisyen, nota dan permainan Bahasa Melayu untuk pelajar sekolah menengah.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <nav aria-label="Menu utama">
+      <a href="#tentang">Tentang</a><a href="#subjek">Subjek</a><a href="#nota">Nota</a><a href="#permainan">Permainan</a><a href="#hubungi">Hubungi</a>
+    </nav>
+    <p class="badge" data-t="name">[Nama Anda]</p>
+    <h1 data-t="tagline">Belajar Bahasa Melayu dengan seronok</h1>
+    <p class="lead" data-t="intro"></p>
+    <div class="actions">
+      <a class="btn sun" id="wa" href="#hubungi">WhatsApp saya</a>
+      <a class="btn ghost" href="#nota">Nota percuma</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="err" id="err" hidden>Kandungan tidak dapat dimuatkan. Buka laman ini melalui pautan laman web anda, bukan terus dari fail.</p>
+
+  <section id="tentang"><h2>Tentang saya</h2><p class="pre" data-t="about"></p></section>
+
+  <section id="subjek"><h2>Apa yang saya ajar</h2><div class="grid" id="subjects"></div></section>
+
+  <section id="nota">
+    <h2>Nota</h2>
+    <div class="chips" id="chips" role="group" aria-label="Tapis mengikut tingkatan"></div>
+    <ul class="notes" id="notes"></ul>
+    <p class="muted" id="noNotes" hidden>Belum ada nota untuk pilihan ini.</p>
+  </section>
+
+  <section id="permainan">
+    <h2>Permainan: Lengkapkan peribahasa</h2>
+    <div class="quiz" id="quiz" aria-live="polite"></div>
+  </section>
+
+  <section id="links"><h2>Pautan berguna</h2><ul class="links" id="linkList"></ul></section>
+
+  <section id="rates"><h2>Yuran dan masa</h2><p class="pre" data-t="rates"></p></section>
+
+  <section id="hubungi">
+    <h2>Hubungi saya</h2>
+    <p>Beritahu saya tingkatan pelajar dan bahagian yang perlu dibantu.</p>
+    <div class="actions"><a class="btn violet" id="wa2" href="#">WhatsApp</a><a class="btn outline" id="mail" href="#">E-mel</a></div>
+  </section>
+</main>
+
+<footer><div class="wrap">&copy; <span id="y">2026</span> <span data-t="name"></span> &middot; <a href="admin/">Admin</a></div></footer>
+<script src="app.js"></script>
+</body>
+</html>
