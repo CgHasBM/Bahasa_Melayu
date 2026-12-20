@@ -37,7 +37,7 @@ function notes(items){
     li.appendChild(el("span","ti",n.title));
     if(n.category)li.appendChild(el("span","tag",n.category));
     if((n.forms||[]).length)li.appendChild(el("span","fm","Tingkatan "+n.forms.join(", ")));
-    if(n.file){var a=el("a","","Muat turun");a.href=n.file;li.appendChild(a)}
+    if(n.file){var a=el("a","","Muat turun");a.href=String(n.file).replace(/^\//,"");li.appendChild(a)}
     list.appendChild(li);
   });
   ["all",1,2,3,4,5].forEach(function(f){
