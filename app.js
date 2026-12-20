@@ -6,8 +6,8 @@ function get(u){return fetch(u,{cache:"no-cache"}).then(function(r){if(!r.ok)thr
 function shuffle(a){a=a.slice();for(var n=a.length-1;n>0;n--){var k=Math.floor(Math.random()*(n+1)),t=a[n];a[n]=a[k];a[k]=t}return a}
 $("y").textContent=new Date().getFullYear();
 
-Promise.all([get("content/site.json"),get("content/notes.json"),get("content/quiz.json")]).then(function(d){
-  site(d[0]);notes(d[1].items||[]);quiz(d[2].items||[]);
+Promise.all([get("content/site.json"),get("content/notes.json"),get("content/quiz.json"),get("content/games.json").catch(function(){return{items:[]}})]).then(function(d){
+  site(d[0]);notes(d[1].items||[]);quiz(d[2].items||[]);games(d[3].items||[]);
 }).catch(function(){$("err").hidden=false});
 
 function site(s){
@@ -26,6 +26,16 @@ function site(s){
   if(!(s.links||[]).length)$("links").hidden=true;
   if(!s.rates)$("rates").hidden=true;
   if(!s.about)$("tentang").hidden=true;
+}
+
+function games(items){
+  var g=$("games");if(!items.length)return;$("gamesTitle").hidden=false;
+  items.forEach(function(x,i){
+    var c=el("div","card");c.style.setProperty("--c",PAL[(i+1)%5]);
+    c.appendChild(el("h3","",x.title));if(x.description)c.appendChild(el("p","",x.description));
+    if(x.file){var a=el("a","btn sun","Main sekarang");a.href=String(x.file).replace(/^\//,"");a.target="_blank";a.rel="noopener";c.appendChild(a)}
+    g.appendChild(c);
+  });
 }
 
 function notes(items){
@@ -55,7 +65,7 @@ function notes(items){
 
 function quiz(Q){
   var box=$("quiz"),order,i,score;
-  if(!Q.length){$("permainan").hidden=true;return}
+  if(!Q.length){box.hidden=true;return}
   function start(){order=shuffle(Q);i=0;score=0;show()}
   function show(){
     box.textContent="";var d=order[i];

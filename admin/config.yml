@@ -1,7 +1,7 @@
 # Tukar nilai repo kepada: nama-pengguna-github/nama-repositori anda
 backend:
   name: github
-  repo: CgHasBM/Bahasa_Melayu
+  repo: NAMA-PENGGUNA/NAMA-REPO
   branch: main
 
 media_folder: uploads
@@ -66,3 +66,14 @@ collections:
                 widget: list
                 field: {label: Pilihan, name: pilihan, widget: string}
               - {label: Maksud, name: m, widget: text, required: false}
+      - name: games
+        label: Permainan lain (fail HTML)
+        file: content/games.json
+        fields:
+          - label: Permainan
+            name: items
+            widget: list
+            fields:
+              - {label: Nama permainan, name: title, widget: string}
+              - {label: Keterangan, name: description, widget: string, required: false}
+              - {label: Fail permainan (HTML), name: file, widget: file}

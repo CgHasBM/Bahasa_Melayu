@@ -39,6 +39,8 @@ h2{font:800 clamp(1.8rem,4vw,2.4rem)/1.15 var(--head);margin:0 0 1.2rem;color:va
 .tag{padding:.1rem .8rem;border-radius:2rem;background:var(--c);color:#fff;font:800 .85rem var(--head)}
 .notes .fm{color:var(--muted);font-size:.95rem}
 .links li{background:#fff;border-radius:1rem;padding:.8rem 1.1rem}
+.sub{font:800 1.5rem var(--head);margin:2.5rem 0 1rem;color:var(--violet)}
+.card .btn{margin-top:.6rem}
 .muted{color:var(--muted)}
 .quiz{max-width:38rem;background:#fff;border-radius:1.5rem;padding:1.6rem;border:4px solid var(--sun)}
 .quiz .count{font:800 .95rem var(--head);color:var(--muted);margin:0 0 .5rem}
