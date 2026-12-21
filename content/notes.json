@@ -1,7 +1,13 @@
-{"items":[
- {"title":"Imbuhan: awalan, akhiran, apitan","category":"Tatabahasa","forms":["1","2"],"file":""},
- {"title":"Peribahasa dan simpulan bahasa","category":"Peribahasa","forms":["1","2","3","4","5"],"file":""},
- {"title":"Karangan: pendahuluan, isi, penutup","category":"Penulisan","forms":["1","2","3","4","5"],"file":""},
- {"title":"Pantun dan syair","category":"Kesusasteraan","forms":["1","2","3"],"file":""},
- {"title":"Teknik menjawab soalan kefahaman","category":"Kefahaman","forms":["4","5"],"file":""}
-]}
+{
+  "items": [
+    {
+      "title": "Imbuhan: awalan, akhiran, apitan",
+      "category": "Tatabahasa",
+      "forms": [
+        "4",
+        "5"
+      ],
+      "file": ""
+    }
+  ]
+}
