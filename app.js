@@ -7,6 +7,7 @@ function get(u){return fetch(u,{cache:"no-cache"}).then(function(r){if(!r.ok)thr
 function opt(u){return get(u).catch(function(){return{items:[]}})}
 function shuffle(a){a=a.slice();for(var n=a.length-1;n>0;n--){var k=Math.floor(Math.random()*(n+1)),t=a[n];a[n]=a[k];a[k]=t}return a}
 function rel(u){return String(u||"").replace(/^\//,"")}
+function touch(){return !!(window.matchMedia&&matchMedia("(pointer:coarse)").matches)}
 function norm(t){return String(t).trim().toLowerCase().replace(/\s+/g," ")}
 $("y").textContent=new Date().getFullYear();
 
@@ -44,7 +45,8 @@ function viewer(url,name,close){
   else if(/^(mp4|webm)$/.test(ext)){v=el("video","vframe");v.controls=true;v.src=u}
   else if(/^(mp3|wav|ogg)$/.test(ext)){v=el("audio","vimg");v.controls=true;v.src=u}
   else if(/^(docx?|pptx?|xlsx?)$/.test(ext)){v=el("iframe","vframe");v.src="https://view.officeapps.live.com/op/embed.aspx?src="+encodeURIComponent(new URL(u,location.href).href)}
-  else if(/^(pdf|html?|txt)$/.test(ext)){v=el("iframe","vframe");v.src=u}
+  else if(ext==="pdf"){v=el("iframe","vframe");v.src=(touch()||navigator.pdfViewerEnabled===false)?"https://mozilla.github.io/pdf.js/web/viewer.html?file="+encodeURIComponent(new URL(u,location.href).href):u}
+  else if(/^(html?|txt)$/.test(ext)){v=el("iframe","vframe");v.src=u}
   else v=el("p","vnone","Fail jenis ini tidak boleh dipratonton. Sila guna butang Muat turun.");
   if(v.tagName==="IFRAME")v.title=name;
   w.appendChild(v);return w;
@@ -109,10 +111,26 @@ function games(items){
         if(on){stop();return}
         var m=String(x.embed).match(/src=["']([^"']+)["']/),src=String(m?m[1]:x.embed).trim();if(!/^https?:/i.test(src))src=rel(src);
         var f=el("iframe","gframe");f.src=src;f.title=x.title;f.allowFullscreen=true;f.setAttribute("allow","fullscreen; autoplay; gamepad; accelerometer; gyroscope");
+        var fsOK=!!(f.requestFullscreen||f.webkitRequestFullscreen);
+        function goFs(){var r=f.requestFullscreen||f.webkitRequestFullscreen;if(r)r.call(f)}
+        if(window.matchMedia("(max-width:700px)").matches||touch()){
+          /* telefon: buka dalam lapisan skrin penuh di dalam laman */
+          f.className="oframe";
+          var ov=el("div","overlay"),top=el("div","otop"),cl=el("button","btn sun","Tutup"),close,esc;
+          cl.type="button";top.appendChild(el("span","ot",x.title));
+          if(x.width>x.height)top.appendChild(el("span","ohint","Pusingkan telefon ke mod melintang"));
+          if(fsOK){var fb=el("button","btn","Skrin penuh");fb.type="button";fb.addEventListener("click",goFs);top.appendChild(fb)}
+          top.appendChild(cl);ov.appendChild(top);ov.appendChild(f);
+          close=function(){ov.remove();document.body.classList.remove("noscroll");document.removeEventListener("keydown",esc)};
+          esc=function(e){if(e.key==="Escape")close()};
+          cl.addEventListener("click",close);document.addEventListener("keydown",esc);
+          document.body.classList.add("noscroll");document.body.appendChild(ov);
+          return;
+        }
         f.style.setProperty("--ar",x.width&&x.height?x.width+"/"+x.height:"16/9");
-        var bar=el("div","actions"),fs=el("button","btn ghost","Skrin penuh");fs.type="button";
-        fs.addEventListener("click",function(){if(f.requestFullscreen)f.requestFullscreen()});
-        bar.appendChild(fs);slot.appendChild(f);slot.appendChild(bar);
+        var bar=el("div","actions");
+        if(fsOK){var fs=el("button","btn ghost","Skrin penuh");fs.type="button";fs.addEventListener("click",goFs);bar.appendChild(fs)}
+        slot.appendChild(f);slot.appendChild(bar);
         c.classList.add("playing");p.textContent="Tutup permainan";on=true;
       });
       row.appendChild(p);

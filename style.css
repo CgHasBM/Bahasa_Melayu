@@ -86,3 +86,33 @@ details[open].cat>summary::after,details[open].qset>summary::after{content:"\221
 footer{margin-top:4rem;padding:2rem 0;background:var(--ink);color:#fff;font-size:1rem}
 footer a{color:var(--sun)}
 @media (prefers-reduced-motion:reduce){.btn:hover{transform:none}html{scroll-behavior:auto}}
+
+/* ---------- telefon ---------- */
+html{-webkit-text-size-adjust:100%}
+button,.btn,summary,nav a{touch-action:manipulation}
+nav a{padding:.4rem 0}
+.fbtn{padding:.5rem 1rem}.chip{padding:.55rem 1rem}
+body.noscroll{overflow:hidden}
+.overlay{position:fixed;inset:0;z-index:1000;background:#000;display:flex;flex-direction:column;height:100vh;height:100dvh}
+.otop{display:flex;align-items:center;gap:.5rem;padding:.5rem .75rem;padding-top:calc(.5rem + env(safe-area-inset-top,0px));background:var(--ink);color:#fff;flex:0 0 auto}
+.otop .ot{flex:1 1 auto;min-width:0;font:800 1rem var(--head);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.otop .btn{padding:.45rem 1rem;font-size:.95rem;background:#fff;color:var(--ink);border-color:#fff}
+.otop .btn.sun{background:var(--sun);border-color:var(--sun)}
+.ohint{display:none;font:800 .8rem/1.2 var(--head);color:var(--sun);max-width:7rem}
+@media (orientation:portrait){.ohint{display:block}}
+.oframe{flex:1 1 auto;min-height:0;width:100%;border:0;background:#000}
+@media (max-width:40rem){
+  body{font-size:1.05rem}
+  .wrap{padding:0 1rem}
+  .hero{padding-bottom:3.5rem;border-radius:0 0 2rem 2rem}
+  .hero::before{width:9rem;height:9rem;right:-3rem;top:-3rem}
+  .hero::after{width:6rem;height:6rem;right:8%;bottom:-2.5rem}
+  nav{gap:.25rem 1.1rem;margin-bottom:2rem}
+  main>section>details>summary{font-size:1.25rem;padding:.8rem 1.1rem}
+  .body{padding:1.1rem}
+  details.cat>summary,details.qset>summary{font-size:1.1rem}
+  .vframe{height:65vh}
+  .quiz{padding:0 .8rem 1rem}
+  .quiz .q{font-size:1.25rem}
+  .txt{max-width:none;margin:0 0 .6rem}
+}
