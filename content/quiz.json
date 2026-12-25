@@ -1,10 +1,20 @@
 {"items":[
- {"q":"Malu bertanya, ...","a":"sesat jalan","w":["lapar perut","jauh perjalanan"],"m":"Jika kita tidak bertanya, kita akan tersilap atau tidak tahu."},
- {"q":"Sedikit demi sedikit, lama-lama ...","a":"menjadi bukit","w":["menjadi sungai","menjadi lautan"],"m":"Usaha kecil yang berterusan akan memberi hasil yang besar."},
- {"q":"Berat sama dipikul, ...","a":"ringan sama dijinjing","w":["ringan sama dipegang","ringan sama diangkat"],"m":"Susah dan senang ditanggung bersama-sama."},
- {"q":"Alah membeli, ...","a":"menang memakai","w":["kalah memakai","menang menjual"],"m":"Barang yang mahal tetapi bermutu akan tahan lama dan berbaloi."},
- {"q":"Bagai aur dengan ...","a":"tebing","w":["batu","pantai"],"m":"Dua pihak yang saling memerlukan antara satu sama lain."},
- {"q":"Ada udang di sebalik ...","a":"batu","w":["kolam","daun"],"m":"Ada niat tersembunyi di sebalik sesuatu perbuatan."},
- {"q":"Bukit sama didaki, ...","a":"lurah sama dituruni","w":["lurah sama dilalui","sungai sama diseberangi"],"m":"Sama-sama menghadapi susah dan senang."},
- {"q":"Harimau mati meninggalkan belang, manusia mati meninggalkan ...","a":"nama","w":["harta","kubur"],"m":"Orang yang baik dikenang kerana jasa dan nama baiknya."}
+ {"title":"Lengkapkan peribahasa","type":"pilihan","questions":[
+  {"q":"Malu bertanya, ...","a":"sesat jalan","w":["lapar perut","jauh perjalanan"],"m":"Jika kita tidak bertanya, kita akan tersilap atau tidak tahu."},
+  {"q":"Sedikit demi sedikit, lama-lama ...","a":"menjadi bukit","w":["menjadi sungai","menjadi lautan"],"m":"Usaha kecil yang berterusan akan memberi hasil yang besar."},
+  {"q":"Berat sama dipikul, ...","a":"ringan sama dijinjing","w":["ringan sama dipegang","ringan sama diangkat"],"m":"Susah dan senang ditanggung bersama-sama."},
+  {"q":"Alah membeli, ...","a":"menang memakai","w":["kalah memakai","menang menjual"],"m":"Barang yang mahal tetapi bermutu akan tahan lama dan berbaloi."},
+  {"q":"Bagai aur dengan ...","a":"tebing","w":["batu","pantai"],"m":"Dua pihak yang saling memerlukan antara satu sama lain."},
+  {"q":"Ada udang di sebalik ...","a":"batu","w":["kolam","daun"],"m":"Ada niat tersembunyi di sebalik sesuatu perbuatan."},
+  {"q":"Bukit sama didaki, ...","a":"lurah sama dituruni","w":["lurah sama dilalui","sungai sama diseberangi"],"m":"Sama-sama menghadapi susah dan senang."},
+  {"q":"Harimau mati meninggalkan belang, manusia mati meninggalkan ...","a":"nama","w":["harta","kubur"],"m":"Orang yang baik dikenang kerana jasa dan nama baiknya."}
+ ]},
+ {"title":"Betul atau salah: tatabahasa","type":"betul-salah","questions":[
+  {"q":"Imbuhan awalan diletakkan di hadapan kata dasar.","a":"Betul","m":"Contohnya ber-, me- dan di-."},
+  {"q":"\u201CCantik\u201D ialah kata kerja.","a":"Salah","m":"\u201CCantik\u201D ialah kata adjektif."}
+ ]},
+ {"title":"Isi tempat kosong","type":"isi","questions":[
+  {"q":"Kata dasar bagi \u201Cberjalan\u201D ialah ...","a":"jalan"},
+  {"q":"Lawan kata bagi \u201Crajin\u201D ialah ...","a":"malas|pemalas"}
+ ]}
 ]}

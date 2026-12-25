@@ -1,7 +1,7 @@
 # Tukar nilai repo kepada: nama-pengguna-github/nama-repositori anda
 backend:
   name: github
-  repo: CgHasBM/Bahasa_Melayu
+  repo: NAMA-PENGGUNA/NAMA-REPO
   branch: main
 
 media_folder: uploads
@@ -37,7 +37,7 @@ collections:
               - {label: Tajuk, name: title, widget: string}
               - {label: Alamat web, name: url, widget: string}
   - name: bahan
-    label: Nota dan permainan
+    label: Nota, kuiz dan permainan
     files:
       - name: notes
         label: Nota
@@ -48,26 +48,45 @@ collections:
             widget: list
             fields:
               - {label: Tajuk, name: title, widget: string}
-              - {label: Bahagian, name: category, widget: select, options: [Tatabahasa, Penulisan, Peribahasa, Kesusasteraan, Kefahaman, Lain-lain]}
+              - {label: Bahagian (nota dengan bahagian sama dikumpulkan), name: category, widget: select, options: [Tatabahasa, Penulisan, Peribahasa, Kesusasteraan, Kefahaman, Lain-lain]}
               - {label: Tingkatan, name: forms, widget: select, multiple: true, options: ["1","2","3","4","5"]}
-              - {label: Fail (PDF, gambar, dll.), name: file, widget: file, required: false}
+              - label: Fail (boleh tambah banyak)
+                name: files
+                widget: list
+                required: false
+                fields:
+                  - {label: Nama paparan (pilihan), name: label, widget: string, required: false}
+                  - {label: Fail (PDF, gambar, Word, PowerPoint, video), name: file, widget: file}
       - name: quiz
-        label: Soalan permainan
+        label: Kuiz (tambah atau buang set kuiz)
         file: content/quiz.json
         fields:
-          - label: Soalan
+          - label: Set kuiz
             name: items
             widget: list
             fields:
-              - {label: Peribahasa (guna ... untuk bahagian yang hilang), name: q, widget: string}
-              - {label: Jawapan betul, name: a, widget: string}
-              - label: Jawapan salah
-                name: w
+              - {label: Nama kuiz, name: title, widget: string}
+              - label: Jenis kuiz
+                name: type
+                widget: select
+                options:
+                  - {label: Pilihan berganda, value: pilihan}
+                  - {label: Betul / Salah, value: betul-salah}
+                  - {label: Isi tempat kosong, value: isi}
+              - label: Soalan
+                name: questions
                 widget: list
-                field: {label: Pilihan, name: pilihan, widget: string}
-              - {label: Maksud, name: m, widget: text, required: false}
+                fields:
+                  - {label: "Soalan (Pilihan berganda: guna ... untuk bahagian hilang)", name: q, widget: string}
+                  - {label: "Jawapan betul (Betul/Salah: tulis Betul atau Salah. Isi tempat kosong: asingkan beberapa jawapan dengan |)", name: a, widget: string}
+                  - label: Jawapan salah (untuk Pilihan berganda sahaja)
+                    name: w
+                    widget: list
+                    required: false
+                    field: {label: Pilihan, name: pilihan, widget: string}
+                  - {label: Penerangan selepas menjawab, name: m, widget: text, required: false}
       - name: games
-        label: Permainan lain (fail HTML)
+        label: Permainan
         file: content/games.json
         fields:
           - label: Permainan
@@ -76,4 +95,8 @@ collections:
             fields:
               - {label: Nama permainan, name: title, widget: string}
               - {label: Keterangan, name: description, widget: string, required: false}
-              - {label: Fail permainan (HTML), name: file, widget: file}
+              - {label: Gambar kecil (thumbnail), name: thumbnail, widget: image, required: false}
+              - {label: "Kod embed itch.io (tampal seluruh kod iframe atau alamat src) ATAU laluan fail permainan di laman ini", name: embed, widget: text, required: false}
+              - {label: Lebar permainan (px), name: width, widget: number, required: false}
+              - {label: Tinggi permainan (px), name: height, widget: number, required: false}
+              - {label: Fail zip untuk dimuat turun (pilihan), name: download, widget: file, required: false}

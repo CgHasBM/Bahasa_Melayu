@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cikgu Bahasa Melayu</title>
-<meta name="description" content="Tuisyen, nota dan permainan Bahasa Melayu untuk pelajar sekolah menengah.">
+<meta name="description" content="Tuisyen, nota, kuiz dan permainan Bahasa Melayu untuk pelajar sekolah menengah.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
@@ -14,7 +14,7 @@
 <header class="hero">
   <div class="wrap">
     <nav aria-label="Menu utama">
-      <a href="#tentang">Tentang</a><a href="#subjek">Subjek</a><a href="#nota">Nota</a><a href="#permainan">Permainan</a><a href="#hubungi">Hubungi</a>
+      <a href="#tentang">Tentang</a><a href="#subjek">Subjek</a><a href="#nota">Nota</a><a href="#kuiz">Kuiz</a><a href="#permainan">Permainan</a><a href="#hubungi">Hubungi</a>
     </nav>
     <p class="badge" data-t="name">[Nama Anda]</p>
     <h1 data-t="tagline">Belajar Bahasa Melayu dengan seronok</h1>
@@ -29,33 +29,28 @@
 <main class="wrap">
   <p class="err" id="err" hidden>Kandungan tidak dapat dimuatkan. Buka laman ini melalui pautan laman web anda, bukan terus dari fail.</p>
 
-  <section id="tentang"><h2>Tentang saya</h2><p class="pre" data-t="about"></p></section>
+  <section id="tentang"><details><summary>Tentang saya</summary><div class="body"><p class="pre" data-t="about"></p></div></details></section>
 
-  <section id="subjek"><h2>Apa yang saya ajar</h2><div class="grid" id="subjects"></div></section>
+  <section id="subjek"><details><summary>Apa yang saya ajar</summary><div class="body"><div class="grid" id="subjects"></div></div></details></section>
 
-  <section id="nota">
-    <h2>Nota</h2>
+  <section id="nota"><details><summary>Nota</summary><div class="body">
     <div class="chips" id="chips" role="group" aria-label="Tapis mengikut tingkatan"></div>
-    <ul class="notes" id="notes"></ul>
+    <div id="notes"></div>
     <p class="muted" id="noNotes" hidden>Belum ada nota untuk pilihan ini.</p>
-  </section>
+  </div></details></section>
 
-  <section id="permainan">
-    <h2>Permainan: Lengkapkan peribahasa</h2>
-    <div class="quiz" id="quiz" aria-live="polite"></div>
-    <h3 class="sub" id="gamesTitle" hidden>Permainan lain</h3>
-    <div class="grid" id="games"></div>
-  </section>
+  <section id="kuiz"><details><summary>Kuiz</summary><div class="body"><div id="quizzes"></div></div></details></section>
 
-  <section id="links"><h2>Pautan berguna</h2><ul class="links" id="linkList"></ul></section>
+  <section id="permainan"><details><summary>Permainan</summary><div class="body"><div class="grid" id="games"></div></div></details></section>
 
-  <section id="rates"><h2>Yuran dan masa</h2><p class="pre" data-t="rates"></p></section>
+  <section id="links"><details><summary>Pautan berguna</summary><div class="body"><ul class="links" id="linkList"></ul></div></details></section>
 
-  <section id="hubungi">
-    <h2>Hubungi saya</h2>
+  <section id="rates"><details><summary>Yuran dan masa</summary><div class="body"><p class="pre" data-t="rates"></p></div></details></section>
+
+  <section id="hubungi"><details><summary>Hubungi saya</summary><div class="body">
     <p>Beritahu saya tingkatan pelajar dan bahagian yang perlu dibantu.</p>
     <div class="actions"><a class="btn violet" id="wa2" href="#">WhatsApp</a><a class="btn outline" id="mail" href="#">E-mel</a></div>
-  </section>
+  </div></details></section>
 </main>
 
 <footer><div class="wrap">&copy; <span id="y">2026</span> <span data-t="name"></span> &middot; <a href="admin/">Admin</a></div></footer>
