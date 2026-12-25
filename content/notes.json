@@ -1,7 +1,76 @@
-{"items":[
- {"title":"Imbuhan: awalan, akhiran, apitan","category":"Tatabahasa","forms":["1","2"],"files":[]},
- {"title":"Peribahasa dan simpulan bahasa","category":"Peribahasa","forms":["1","2","3","4","5"],"files":[]},
- {"title":"Karangan: pendahuluan, isi, penutup","category":"Penulisan","forms":["1","2","3","4","5"],"files":[]},
- {"title":"Pantun dan syair","category":"Kesusasteraan","forms":["1","2","3"],"files":[]},
- {"title":"Teknik menjawab soalan kefahaman","category":"Kefahaman","forms":["4","5"],"files":[]}
-]}
+{
+  "items": [
+    {
+      "title": "Kata Nama",
+      "category": "Tatabahasa",
+      "forms": [
+        "4",
+        "5"
+      ],
+      "files": [
+        {
+          "label": "Nota Video",
+          "file": "/uploads/Untitled design (3).mp4"
+        },
+        {
+          "label": "Nota Tambahan",
+          "file": "/uploads/Screenshot 2026-12-25 194112.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Kata Ganda",
+      "category": "Tatabahasa",
+      "forms": [
+        "5",
+        "4"
+      ],
+      "files": [
+        {
+          "label": "Nota Video",
+          "file": "/uploads/Untitled design.mp4"
+        },
+        {
+          "label": "Nota Tambahan",
+          "file": "/uploads/Screenshot 2026-12-25 194909.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Kata Adjektif",
+      "category": "Tatabahasa",
+      "forms": [
+        "5",
+        "4"
+      ],
+      "files": [
+        {
+          "label": "Nota Video",
+          "file": "/uploads/Untitled design (2).mp4"
+        },
+        {
+          "label": "Nota Tambahan",
+          "file": "/uploads/Screenshot 2026-12-25 200838.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Kata Kerja",
+      "category": "Tatabahasa",
+      "forms": [
+        "5",
+        "4"
+      ],
+      "files": [
+        {
+          "label": "Nota Video",
+          "file": "/uploads/Untitled design (1).mp4"
+        },
+        {
+          "label": "Nota Tambahan",
+          "file": "/uploads/Screenshot 2026-12-25 201114.pdf"
+        }
+      ]
+    }
+  ]
+}
