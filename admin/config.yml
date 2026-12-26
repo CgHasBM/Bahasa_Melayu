@@ -48,7 +48,7 @@ collections:
             widget: list
             fields:
               - {label: Tajuk, name: title, widget: string}
-              - {label: Bahagian (nota dengan bahagian sama dikumpulkan), name: category, widget: select, options: [Tatabahasa, Penulisan, Peribahasa, Kesusasteraan, Kefahaman, Lain-lain]}
+              - {label: Bahagian (nota dengan bahagian sama dikumpulkan), name: category, widget: select, options: [Tatabahasa, Penulisan, Peribahasa, Kesusasteraan, Pemahaman, Lain-lain]}
               - {label: Tingkatan, name: forms, widget: select, multiple: true, options: ["1","2","3","4","5"]}
               - label: Fail (boleh tambah banyak)
                 name: files
